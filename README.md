@@ -168,5 +168,5 @@ Al completar este plan de estudio con **Cisco Networking Academy**, se desarroll
 ---
 
 <p align="center">
-  <sub>Desarrollado por <b>Gonzalo Lizcano</b> en el marco de la formación <b>Cisco Networking Academy</b> • 2026</sub>
+  <sub>Desarrollado por <b>Gonzalo Lizcano</b> en el marco de la formación <b>Cisco Networking Academy</b> • 2025</sub>
 </p>
