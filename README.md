@@ -12,53 +12,6 @@ El contenido abarca desde el control de flujo estructurado hasta el desarrollo d
 
 ---
 
-## 🗺️ Ruta de Aprendizaje (Diagrama Interactivo)
-
-El siguiente diagrama en **Mermaid** resume la arquitectura temática y los módulos cubiertos en el curso:
-
-```mermaid
-flowchart TD
-    %% Estilos de Nodos
-    classDef main fill:#005073,stroke:#002B3D,stroke-width:2px,color:#FFFFFF,font-weight:bold;
-    classDef module fill:#183654,stroke:#0B1C2D,stroke-width:2px,color:#FFFFFF;
-    classDef topic fill:#2A5298,stroke:#1E3C72,stroke-width:2px,color:#FFFFFF;
-    classDef project fill:#27AE60,stroke:#1E8449,stroke-width:2px,color:#FFFFFF,font-weight:bold;
-
-    Root["🐍 Cisco Python Academy"] ::: main
-
-    Root --> Mod1["📦 Módulo 1: Módulos & Paquetes (PIP)"] ::: module
-    Root --> Mod2["🔤 Módulo 2: Cadenas & Excepciones"] ::: module
-    Root --> Mod3["⚡ Módulo 3: Lógica & Control de Flujo"] ::: module
-    Root --> Mod4["🚀 Módulo 4: Algoritmos & Proyectos"] ::: module
-
-    %% Modulo 1
-    Mod1 --> M1_1["Manejo de Namespaces (import / from)"] ::: topic
-    Mod1 --> M1_2["Creación de Módulos Propios (module.py)"] ::: topic
-    Mod1 --> M1_3["Ecosistema PyPI & CLI (pip install / list)"] ::: topic
-    M1_3 --> P1["📜 UsandoPIP.py / Prueba2PIP.py"] ::: project
-
-    %% Modulo 2
-    Mod2 --> M2_1["Procesamiento de Cadenas (Unicode / ASCII)"] ::: topic
-    Mod2 --> M2_2["Métodos de String (split, join, find)"] ::: topic
-    Mod2 --> M2_3["Manejo Defensivo de Excepciones (try / except)"] ::: topic
-    M2_3 --> P2["🔐 Encriptado.py (Algoritmo de Transposición)"] ::: project
-
-    %% Modulo 3
-    Mod3 --> M3_1["Ciclos Iterativos (for, while, break, continue)"] ::: topic
-    Mod3 --> M3_2["Funciones, Scopes y Retorno de Datos"] ::: topic
-    M3_1 --> P3["🧹 devoradordevocales.py / Breakycontinue.py"] ::: project
-
-    %% Modulo 4
-    Mod4 --> M4_1["Validación de Estándares Internacionales"] ::: topic
-    Mod4 --> M4_2["Representación Matricial ASCII"] ::: topic
-    Mod4 --> M4_3["Matemática Financiera & Reducción Digital"] ::: topic
-    M4_1 --> P4["🏦 ValidadorIBAN.py"] ::: project
-    M4_2 --> P5["📟 DisplayLED.py"] ::: project
-    M4_3 --> P6["✨ Numeromagic.py / Interescompuesto.py"] ::: project
-```
-
----
-
 ## 📂 Estructura y Catálogo de Scripts
 
 A continuación se detalla la organización de los archivos fuente almacenados en el repositorio:
