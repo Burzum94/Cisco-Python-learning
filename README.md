@@ -189,7 +189,7 @@ print(f"Resultado: {resultado}")
 
 ### 1. Clonar el repositorio
 ```bash
-git clone <URL-DEL-REPOSITORIO>
+git clone <https://github.com/Burzum94/Cisco-Python-learning>
 cd Cisco-Python-learning
 ```
 
